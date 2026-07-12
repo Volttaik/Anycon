@@ -3,7 +3,7 @@
 
 type AppRoutes = "/"
 type AppRouteHandlerRoutes = "/api/sessions" | "/api/sessions/[id]"
-type PageRoutes = "/not-found"
+type PageRoutes = never
 type LayoutRoutes = "/"
 type RedirectRoutes = never
 type RewriteRoutes = never
@@ -14,7 +14,6 @@ interface ParamMap {
   "/": {}
   "/api/sessions": {}
   "/api/sessions/[id]": { "id": string; }
-  "/not-found": {}
 }
 
 
